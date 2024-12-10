@@ -4,6 +4,6 @@ Welcome to the VModeration docs
 
 [Commands](https://github.com/xamyl/VModeration/wiki/Commands)
 
-[Self-hosting](https://example.net)
+[Self-hosting](https://github.com/xamyl/VModeration/wiki/Self%E2%80%90hosting)
 
 
