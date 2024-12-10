@@ -2,6 +2,7 @@
 
     git clone https://github.com/xamyl/VModeration.git
     cd VModeration
+    npm i
 
 ## Getting the bot token
 
