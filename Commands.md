@@ -2,6 +2,7 @@
 
 - `/help` Displays a list of all available commands
 - `/membercount` Displays current member count
+- `/uwu` uwu
 
 # Moderation Commands
 
