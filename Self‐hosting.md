@@ -16,6 +16,6 @@ It should look like this: `TOKEN=MTMxMjUwNDQ5NDQwMzIyMzY4NA.Ge61s8.QiH-80FFEFXHu
 
 ## Starting the bot
 
-`node index.js`
+`npm start`
 
 you are now very pro gamer
